@@ -9,7 +9,7 @@ call `download()` once to fetch them from Hugging Face.
 ## Install
 
 ```bash
-uv add "scuti-tts-audio8 @ git+https://github.com/ScutiModelServices/TTS_Audio8_Model.git"
+uv add "scuti-tts-audio8 @ git+https://github.com/ModelLibraries/scuti_tts_audio8.git"
 ```
 
 The CUDA build of torch comes from the PyTorch index; add this index too so
